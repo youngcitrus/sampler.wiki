@@ -1,5 +1,5 @@
 Sample state shape below:
-
+```javascript
 {
   entities: {
 
@@ -101,4 +101,4 @@ Sample state shape below:
         sessionErrors: ["Invalid Username or Password", "Password must be at least 8 characters", "Username has already been taken", "Email is already registered"],
         collectionsErrors: ["Cannot add same sample to collection"]
     }
-}
+} 
