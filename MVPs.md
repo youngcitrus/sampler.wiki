@@ -19,4 +19,4 @@
 **6. Searching samples and sample packs by tags/genre [2 days]**
 * Users can search and find samples and sample packs by keyword
 
-7. Production README [0.5 days]
+**7. Production README [0.5 days]**
