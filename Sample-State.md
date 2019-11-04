@@ -2,7 +2,9 @@ Sample state shape below:
 
 {
   entities: {
+
         users: {
+
             1: {
                 id: 1,
                 username: 'youngcitrus',
