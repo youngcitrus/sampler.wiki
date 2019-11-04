@@ -6,6 +6,9 @@
 * Users can log out
 * User actions (e.g. liking samples/sample packs, creating collections) are limited when not logged in
 
+**2. Sample Pack Show Page**
+* Users can listen to individual samples and play audio on show page
+
 **3. Liking samples/sample packs [1 day]**
 * Users can like samples/sample packs and access/play them from their home page
 
@@ -14,7 +17,7 @@
 * Users can access and listen to their collections from home page
 
 **5. Dashboard and home page [1 day]**
-* Users have a show page from where they can access liked samples and collections
+* Users have a home page from where they can access liked samples and collections
 
 **6. Searching samples and sample packs by tags/genre [2 days]**
 * Users can search and find samples and sample packs by keyword
