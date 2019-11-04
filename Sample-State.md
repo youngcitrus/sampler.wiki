@@ -74,27 +74,27 @@ Sample state shape below:
                 id: 1,
                 title: "Fire Drums",
                 description: "Only the crispiest",
-                user_id: 1,
+                userId: 1,
             },
         },
         
-        collection_items {
+        collectionItems {
             1: {
-                collection_id: 1,
-                sample_id: 1,
+                collectionId: 1,
+                sampleId: 1,
             },
 
             2: {
-                collection_id: 1,
-                sample_id: 2,
+                collectionId: 1,
+                sampleId: 2,
             },
         },
 
     session: {
         currentUser: username,
-        cartItems: {
-                   
-                   }
+        cart: { cartSamples: [1,2,3],
+                cartSamplePacks: [1]
+              }
     },
 
     errors: {
