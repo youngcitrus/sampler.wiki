@@ -1,3 +1,5 @@
+Sample state shape below:
+
 {
   entities: {
         users: {
