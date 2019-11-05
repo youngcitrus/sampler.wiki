@@ -9,7 +9,7 @@ Sample state shape below:
                 id: 1,
                 username: 'youngcitrus',
                 email: 'youngcitrusbeats@gmail.com',
-                image_url: 'http://www.google.com/images/profile_img.jpg'
+                imageUrl: 'http://www.google.com/images/profile_img.jpg'
             }
         },
 
@@ -17,17 +17,17 @@ Sample state shape below:
             1: {
                 id: 1,
                 name: 'Piano Loop Em',
-                pack_id: 1
+                packId: 1
             },
             2: {
                 id: 2,
                 name: 'Smooth Chords Cm',
-                pack_id: 1
+                packId: 1
             },
             3: {
                 id: 3,
                 name: 'Hi-hat Loop Vibes',
-                pack_id: 3
+                packId: 3
             },
         },
 
@@ -36,13 +36,13 @@ Sample state shape below:
                 id: 1,
                 name: 'Lofi Hip-Hop Tool Kit',
                 description: "Your favorite lofi drum breaks, loops, and jazzy chords",
-                image_url: 'http://www.google.com/images/lofi_toolkit.jpg'
+                imageUrl: 'http://www.google.com/images/lofi_toolkit.jpg'
             },
             2: {
                 id: 2,
                 name: 'RnB & Soul Pack',
                 description: "A collection of smooth chords, soulful vocals, and drums that knock",
-                image_url: 'http://www.google.com/images/rnb_soul_pack.jpg'
+                imageUrl: 'http://www.google.com/images/rnb_soul_pack.jpg'
             }
         },
 
