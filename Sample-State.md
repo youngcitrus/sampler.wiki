@@ -17,17 +17,20 @@ Sample state shape below:
             1: {
                 id: 1,
                 name: 'Piano Loop Em',
-                packId: 1
+                packId: 1,
+                likedByUser: True
             },
             2: {
                 id: 2,
                 name: 'Smooth Chords Cm',
-                packId: 1
+                packId: 1,
+                likedByUser: True
             },
             3: {
                 id: 3,
                 name: 'Hi-hat Loop Vibes',
-                packId: 3
+                packId: 3,
+                likedByUser: False
             },
         },
 
@@ -36,13 +39,15 @@ Sample state shape below:
                 id: 1,
                 name: 'Lofi Hip-Hop Tool Kit',
                 description: "Your favorite lofi drum breaks, loops, and jazzy chords",
-                imageUrl: 'http://www.google.com/images/lofi_toolkit.jpg'
+                imageUrl: 'http://www.google.com/images/lofi_toolkit.jpg',
+                likedByUser: True
             },
             2: {
                 id: 2,
                 name: 'RnB & Soul Pack',
                 description: "A collection of smooth chords, soulful vocals, and drums that knock",
-                imageUrl: 'http://www.google.com/images/rnb_soul_pack.jpg'
+                imageUrl: 'http://www.google.com/images/rnb_soul_pack.jpg',
+                likedByUser: False
             }
         },
 
