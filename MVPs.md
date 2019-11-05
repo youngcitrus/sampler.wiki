@@ -22,6 +22,7 @@
 **6. Searching samples and sample packs by tags/genre [2 days]**
 * Users can search and find samples and sample packs by keyword
 
-**6. Adding samples and sample packs to cart**
+**7. Adding samples and sample packs to cart**
+* Users can add samples and sample packs to their cart
 
-**7. Production README [0.5 days]**
+**8. Production README [0.5 days]**
