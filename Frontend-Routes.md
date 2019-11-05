@@ -8,24 +8,28 @@ Root
 ```
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
-```javascript
 
 `/`
-  Home
+  * `Home`
 
 `/login`
-  SessionForm
+  * `SessionForm`
 
 `/signup`
-  SessionForm
+  * `SessionForm`
 
 `/samplePacks/:samplePackId`
-  SamplePackShow
+  * `SamplePackShow`
 
 `/collections`
-  CollectionsIndex
+  * `CollectionsIndex`
 
 `/collections/:collectionId`
-  CollectionShow
+  * `CollectionShow`
 
+`/collections/new`
+* `CreateCollectionForm`
+
+`/collections/:collectionId/edit`
+* `EditCollectionForm`
 
