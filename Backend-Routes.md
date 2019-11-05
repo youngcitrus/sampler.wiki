@@ -15,9 +15,7 @@ HTML
 `DELETE /api/users` - Log out
 
 ### `samples`
-`GET /api/samples/:id` - Retrieve all samples
-
-`GET /api/tracks/:id` - Retrieve a sample
+`GET /api/sample_packs/:id/samples` - Retrieve all samples from a sample pack 
 
 ### `sample_packs`
 `GET /api/sample_packs/:id` - Retrieve all sample packs
