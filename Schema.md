@@ -19,7 +19,7 @@
 |-------------|-----------|---------------------------|
 | `id`        | integer   | not null, primary key     |
 | `name`      | string    | not null, indexed, unique |
-| `file path` | string    | not null, unique          |
+| `file_path` | string    | not null, unique          |
 | `pack_id`   | integer   | not null, foreign key     |
 
 * `pack_id` references the `sample_pack` table
