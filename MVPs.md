@@ -1,3 +1,5 @@
+Sampler is a Splice clone, which is an online marketplace for browsing, organizing, and downloading samples for music production.
+
 **1. Hosting on Heroku [1 day]**
 
 **2. User auth [2 days]**
