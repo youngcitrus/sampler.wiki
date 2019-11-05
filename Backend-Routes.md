@@ -23,15 +23,15 @@ HTML
 `GET /api/sample_packs/:id` - Retrieve a sample pack
 
 ### `collections`
-`GET /api/collections` - Retrieve a user's playlists
+`GET /api/collections` - Retrieve a user's collections
 
-`GET /api/collections/:id` - Retrieve a user's playlist
+`GET /api/collections/:id` - Retrieve a user's collection
 
-`POST /api/collections` - Create a new playlist
+`POST /api/collections` - Create a new collection
 
-`PATCH /api/collections/:id` - Update a user's playlist
+`PATCH /api/collections/:id` - Update a user's collection
 
-`DELETE /api/collections/:id` - Delete a user's playlist
+`DELETE /api/collections/:id` - Delete a user's collection
 
 ### `liked_samples`
 `POST /api/samples/:sample_id/liked_samples` like a sample
