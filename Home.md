@@ -3,7 +3,7 @@ Sampler is a [Splice](https://splice.com) clone.
 
 [Sampler Live](https://soundcloud.com/youngcitrus) (coming soon!)
 
-Sampler Design Documents
+# Sampler Design Documents
 
 * [MVP List](https://github.com/youngcitrus/sampler/wiki/MVPs)
 * [Schema](https://github.com/youngcitrus/sampler/wiki/Schema)
