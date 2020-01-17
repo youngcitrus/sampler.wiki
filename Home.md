@@ -1,7 +1,7 @@
 Welcome to the **Sampler wiki**!
 Sampler is a [Splice](https://splice.com) clone.
 
-[Sampler Live](https://soundcloud.com/youngcitrus) (coming soon!)
+[Sampler Live](https://music-samplr.herokuapp.com)
 
 # Sampler Design Documents
 
