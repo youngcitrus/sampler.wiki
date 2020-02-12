@@ -34,7 +34,7 @@
 | `image_url`   | string    | not null                  |
 | `description` | text      | not null                  |
 
-## `liked_sample`
+## `sample_like`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
@@ -45,7 +45,7 @@
 * `sample_id references the `sample` table
 * `liked_sample` belongs to a `user` and a `sample`
 
-## `liked_pack`
+## `pack_like`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
