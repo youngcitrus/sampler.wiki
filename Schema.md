@@ -43,7 +43,7 @@
 
 * `user_id` references the `user` table
 * `sample_id references the `sample` table
-* `liked_sample` belongs to a `user` and a `sample`
+* `sample_like` belongs to a `user` and a `sample`
 
 ## `pack_like`
 | column name | data type | details               |
@@ -54,7 +54,7 @@
 
 * `user_id` references the `user` table
 * `pack_id references the `sample_pack` table
-* `liked_pack` belongs to a `user` and a `sample_pack`
+* `pack_like` belongs to a `user` and a `sample_pack`
 
 ## `collection`
 | column name   | data type | details               |
